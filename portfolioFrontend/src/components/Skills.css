@@ -1,0 +1,135 @@
+/* ===== SKILLS SECTION ===== */
+.skills {
+    background: var(--bg-primary);
+}
+
+/* Filters */
+.skills__filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 48px;
+}
+
+.skills__filter-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 22px;
+    border-radius: 50px;
+    background: var(--bg-glass);
+    color: var(--text-secondary);
+    border: 1px solid var(--border-glass);
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: all var(--transition-medium);
+    cursor: pointer;
+}
+
+.skills__filter-btn:hover {
+    color: var(--text-primary);
+    border-color: var(--border-accent);
+    background: rgba(108, 99, 255, 0.05);
+}
+
+.skills__filter-btn--active {
+    background: var(--gradient-primary);
+    color: #fff;
+    border-color: transparent;
+    box-shadow: 0 4px 20px var(--accent-primary-glow);
+}
+
+.skills__filter-btn--active:hover {
+    color: #fff;
+}
+
+/* Grid */
+.skills__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+/* Card */
+.skills__card {
+    padding: 28px 24px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    animation: fadeInUp 0.5s ease forwards;
+    opacity: 0;
+}
+
+.skills__card-icon {
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-md);
+    background: rgba(108, 99, 255, 0.1);
+    border: 1px solid rgba(108, 99, 255, 0.15);
+    font-size: 1.5rem;
+    color: var(--accent-primary);
+    transition: all var(--transition-medium);
+}
+
+.skills__card:hover .skills__card-icon {
+    background: var(--gradient-primary);
+    color: #fff;
+    transform: scale(1.1) rotate(5deg);
+    border-color: transparent;
+    box-shadow: 0 4px 20px var(--accent-primary-glow);
+}
+
+.skills__card-name {
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+/* Progress */
+.skills__progress-wrapper {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.skills__progress-bar {
+    flex: 1;
+    height: 6px;
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.skills__progress-fill {
+    height: 100%;
+    background: var(--gradient-primary);
+    border-radius: 3px;
+    transition: width 1s ease;
+}
+
+.skills__progress-value {
+    font-size: 0.8rem;
+    font-family: var(--font-mono);
+    color: var(--accent-secondary);
+    min-width: 36px;
+    text-align: right;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .skills__grid {
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+        gap: 14px;
+    }
+
+    .skills__card {
+        padding: 20px 16px;
+    }
+}
