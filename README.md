@@ -1,8 +1,16 @@
-# Personal Portfolio Website
+# 🌐 Personal Portfolio Website
 
-A full-stack personal portfolio website to showcase projects, skills, and contact information.
+A full-stack personal portfolio built with the **MERN Stack** — showcasing projects, skills, and a contact form, with a secure admin dashboard for content management.
 
-## Tech Stack
+## 🚀 Live Demo
+
+| Service | URL |
+|---------|-----|
+| **Frontend** | [personal-portfolio-f1bp.vercel.app](https://personal-portfolio-f1bp.vercel.app) |
+| **Backend API** | [personal-portfoliopersonal-portfolio.onrender.com/api](https://personal-portfoliopersonal-portfolio.onrender.com/api) |
+| **Admin Panel** | [personal-portfolio-f1bp.vercel.app/admin](https://personal-portfolio-f1bp.vercel.app/admin) |
+
+## 🛠️ Tech Stack
 
 | Layer | Technology |
 |-------|-----------|
@@ -11,45 +19,55 @@ A full-stack personal portfolio website to showcase projects, skills, and contac
 | Database | MongoDB (Mongoose) |
 | Auth | JWT (jsonwebtoken) |
 | Styling | Vanilla CSS (Dark Theme + Glassmorphism) |
+| Deployment | Vercel (Frontend) + Render (Backend) + MongoDB Atlas |
 
-## Features
+## ✨ Features
 
-- **Hero Section** — Typewriter effect, animated background, code window visual
-- **About Section** — Personal bio, stats, and details
-- **Skills Section** — Categorized skills with progress bars, fetched from API
-- **Projects Section** — Filterable project cards with images, tech badges, and links
-- **Contact Section** — Contact form with message storage + email display
-- **Admin Panel** — Full CRUD for projects, skills, and messages at `/admin`
+- **Hero Section** — Typewriter role animation, code window visual, animated particles
+- **About Section** — Personal bio, stats, education details
+- **Skills Section** — Categorized skill cards with icon picker (Languages, Frameworks, Databases, Tools)
+- **Projects Section** — Filterable project cards with images, tech badges, and live/GitHub links
+- **Contact Section** — Contact form with message storage + email/location display
+- **Admin Panel** — Full CRUD dashboard at `/admin` for managing projects, skills, and messages
 - **Responsive Design** — Mobile-first, works on all screen sizes
-- **Glassmorphism UI** — Premium dark theme with frosted glass effects
+- **Glassmorphism UI** — Premium dark theme with frosted glass effects and micro-animations
 
-## Project Structure
+## 📁 Project Structure
 
 ```
 PersonalPortfolio/
-├── portfolioBackend/        # Express.js API server
-│   ├── models/              # Mongoose schemas
-│   ├── apis/                # Route handlers
-│   ├── middlewares/          # JWT verification
-│   ├── server.js            # Entry point
-│   └── seedData.js          # Database seeder
+├── portfolioBackend/          # Express.js API server
+│   ├── apis/                  # Route handlers (project, skill, admin, contact)
+│   ├── models/                # Mongoose schemas
+│   ├── middlewares/           # JWT verification middleware
+│   ├── server.js              # Entry point
+│   ├── seedData.js            # Database seeder
+│   └── .env                   # Environment variables (not in repo)
 │
-├── portfolioFrontend/       # React + Vite
+├── portfolioFrontend/         # React + Vite client
 │   └── src/
-│       ├── components/      # UI components
-│       ├── context/         # Auth context
-│       └── services/        # API service layer
+│       ├── components/        # UI components (Hero, About, Skills, Projects, Contact, Footer)
+│       │   └── admin/         # Admin dashboard components
+│       ├── context/           # Auth context (JWT session management)
+│       └── services/          # API service layer (Axios)
 │
 └── README.md
 ```
 
-## Getting Started
+## 🏁 Getting Started (Local Development)
 
 ### Prerequisites
 - Node.js (v18+)
-- MongoDB (local or Atlas)
+- MongoDB (local or [Atlas](https://cloud.mongodb.com))
 
-### 1. Backend Setup
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/puish-46/Personal-Portfolio.git
+cd Personal-Portfolio
+```
+
+### 2. Backend Setup
 
 ```bash
 cd portfolioBackend
@@ -57,10 +75,11 @@ npm install
 ```
 
 Create a `.env` file:
-```
+```env
 PORT=4000
 MONGODB_URI=mongodb://localhost:27017/portfolioDB
 JWT_SECRET=your_secret_key_here
+FRONTEND_URL=http://localhost:5173
 ```
 
 Seed the database:
@@ -73,7 +92,7 @@ Start the server:
 npm run dev
 ```
 
-### 2. Frontend Setup
+### 3. Frontend Setup
 
 ```bash
 cd portfolioFrontend
@@ -83,26 +102,59 @@ npm run dev
 
 The app will be running at `http://localhost:5173`
 
-### 3. Admin Access
+### 4. Admin Access
 
 Navigate to `http://localhost:5173/admin`
 
 Default credentials (after seeding):
-- **Username:** admin
-- **Password:** admin123
+- **Username:** `admin`
+- **Password:** `admin123`
 
-## API Endpoints
+## 📡 API Endpoints
 
 | Method | Endpoint | Auth | Description |
 |--------|----------|------|-------------|
-| GET | /api/projects | Public | Get all projects |
-| GET | /api/projects/featured | Public | Get featured projects |
-| POST | /api/projects | Admin | Create project |
-| PUT | /api/projects/:id | Admin | Update project |
-| DELETE | /api/projects/:id | Admin | Delete project |
-| GET | /api/skills | Public | Get all skills |
-| POST | /api/skills | Admin | Create skill |
-| DELETE | /api/skills/:id | Admin | Delete skill |
-| POST | /api/admin/login | Public | Admin login |
-| POST | /api/contact | Public | Send message |
-| GET | /api/contact | Admin | Get all messages |
+| GET | `/api/projects` | Public | Get all projects |
+| GET | `/api/projects/featured` | Public | Get featured projects |
+| POST | `/api/projects` | Admin | Create project |
+| PUT | `/api/projects/:id` | Admin | Update project |
+| DELETE | `/api/projects/:id` | Admin | Delete project |
+| GET | `/api/skills` | Public | Get all skills |
+| POST | `/api/skills` | Admin | Create skill |
+| PUT | `/api/skills/:id` | Admin | Update skill |
+| DELETE | `/api/skills/:id` | Admin | Delete skill |
+| POST | `/api/admin/login` | Public | Admin login |
+| GET | `/api/admin/verify` | Admin | Verify JWT token |
+| POST | `/api/contact` | Public | Send message |
+| GET | `/api/contact` | Admin | Get all messages |
+| DELETE | `/api/contact/:id` | Admin | Delete message |
+| GET | `/api/health` | Public | Health check |
+
+## 🌍 Deployment
+
+| Platform | Purpose |
+|----------|---------|
+| **Vercel** | Frontend hosting (auto-deploys from GitHub) |
+| **Render** | Backend API hosting (Web Service) |
+| **MongoDB Atlas** | Cloud database (M0 free tier) |
+
+### Environment Variables
+
+**Backend (Render):**
+```
+MONGODB_URI=mongodb+srv://...your-atlas-connection-string.../portfolioDB
+JWT_SECRET=your_secret_key
+FRONTEND_URL=https://your-frontend.vercel.app
+```
+
+**Frontend (Vercel):**
+```
+VITE_API_URL=https://your-backend.onrender.com/api
+```
+
+## 👤 Author
+
+**Puish Choudhary**
+- GitHub: [@puish-46](https://github.com/puish-46)
+- LinkedIn: [Puish Choudhary](https://www.linkedin.com/in/puish-choudhary-05335a399/)
+- Email: puishchoudhary@gmail.com
