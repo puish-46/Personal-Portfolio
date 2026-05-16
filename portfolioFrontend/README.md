@@ -2,13 +2,13 @@
 
 Modern, responsive portfolio frontend built with React and Vite, featuring a premium dark theme with glassmorphism effects and smooth animations.
 
-## 🚀 Live Site
+##  Live Site
 
 **URL:** [https://personal-portfolio-f1bp.vercel.app](https://personal-portfolio-f1bp.vercel.app)
 
 **Admin Panel:** [https://personal-portfolio-f1bp.vercel.app/admin](https://personal-portfolio-f1bp.vercel.app/admin)
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Framework:** React 18
 - **Build Tool:** Vite
@@ -19,7 +19,7 @@ Modern, responsive portfolio frontend built with React and Vite, featuring a pre
 - **Styling:** Vanilla CSS (custom design system)
 - **Deployment:** Vercel
 
-## ✨ Features
+##  Features
 
 ### Public Pages
 - **Hero** — Animated typewriter roles, code window, particle background, social links
@@ -35,7 +35,7 @@ Modern, responsive portfolio frontend built with React and Vite, featuring a pre
 - **Skills Tab** — Add skills with icon picker, delete skills
 - **Messages Tab** — View and delete contact form submissions
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 portfolioFrontend/
@@ -71,7 +71,7 @@ portfolioFrontend/
 └── vite.config.js
 ```
 
-## 🏁 Getting Started
+##  Getting Started
 
 ### Install Dependencies
 
@@ -105,7 +105,7 @@ npm run build
 
 Output goes to `dist/` folder.
 
-## 🎨 Design System
+##  Design System
 
 The app uses a custom CSS design system defined in `index.css`:
 
@@ -115,7 +115,7 @@ The app uses a custom CSS design system defined in `index.css`:
 - **Animations:** Fade-in, slide-up, pulse, typewriter
 - **Responsive:** Mobile-first breakpoints at 768px and 480px
 
-## 🌍 Deployment (Vercel)
+##  Deployment (Vercel)
 
 | Setting | Value |
 |---------|-------|

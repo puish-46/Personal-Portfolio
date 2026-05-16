@@ -1,8 +1,8 @@
-# 🌐 Personal Portfolio Website
+#  Personal Portfolio Website
 
 A full-stack personal portfolio built with the **MERN Stack** — showcasing projects, skills, and a contact form, with a secure admin dashboard for content management.
 
-## 🚀 Live Demo
+##  Live Demo
 
 | Service | URL |
 |---------|-----|
@@ -10,7 +10,7 @@ A full-stack personal portfolio built with the **MERN Stack** — showcasing pro
 | **Backend API** | [personal-portfoliopersonal-portfolio.onrender.com/api](https://personal-portfoliopersonal-portfolio.onrender.com/api) |
 | **Admin Panel** | [personal-portfolio-f1bp.vercel.app/admin](https://personal-portfolio-f1bp.vercel.app/admin) |
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 |-------|-----------|
@@ -21,7 +21,7 @@ A full-stack personal portfolio built with the **MERN Stack** — showcasing pro
 | Styling | Vanilla CSS (Dark Theme + Glassmorphism) |
 | Deployment | Vercel (Frontend) + Render (Backend) + MongoDB Atlas |
 
-## ✨ Features
+##  Features
 
 - **Hero Section** — Typewriter role animation, code window visual, animated particles
 - **About Section** — Personal bio, stats, education details
@@ -32,7 +32,7 @@ A full-stack personal portfolio built with the **MERN Stack** — showcasing pro
 - **Responsive Design** — Mobile-first, works on all screen sizes
 - **Glassmorphism UI** — Premium dark theme with frosted glass effects and micro-animations
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 PersonalPortfolio/
@@ -54,7 +54,7 @@ PersonalPortfolio/
 └── README.md
 ```
 
-## 🏁 Getting Started (Local Development)
+##  Getting Started (Local Development)
 
 ### Prerequisites
 - Node.js (v18+)
@@ -130,7 +130,7 @@ Default credentials (after seeding):
 | DELETE | `/api/contact/:id` | Admin | Delete message |
 | GET | `/api/health` | Public | Health check |
 
-## 🌍 Deployment
+##  Deployment
 
 | Platform | Purpose |
 |----------|---------|
@@ -152,7 +152,7 @@ FRONTEND_URL=https://your-frontend.vercel.app
 VITE_API_URL=https://your-backend.onrender.com/api
 ```
 
-## 👤 Author
+##  Author
 
 **Puish Choudhary**
 - GitHub: [@puish-46](https://github.com/puish-46)

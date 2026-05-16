@@ -2,13 +2,13 @@
 
 RESTful API server for the Personal Portfolio website, handling projects, skills, contact messages, and admin authentication.
 
-## 🚀 Live API
+##  Live API
 
 **Base URL:** [https://personal-portfoliopersonal-portfolio.onrender.com/api](https://personal-portfoliopersonal-portfolio.onrender.com/api)
 
 **Health Check:** [/api/health](https://personal-portfoliopersonal-portfolio.onrender.com/api/health)
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Runtime:** Node.js
 - **Framework:** Express.js
@@ -17,7 +17,7 @@ RESTful API server for the Personal Portfolio website, handling projects, skills
 - **Middleware:** CORS, JSON body parser
 - **Deployment:** Render (Web Service)
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 portfolioBackend/
@@ -39,7 +39,7 @@ portfolioBackend/
 └── .env                   # Environment config (not in repo)
 ```
 
-## 🏁 Getting Started
+##  Getting Started
 
 ### Install Dependencies
 
@@ -81,7 +81,7 @@ npm start
 
 Server runs at `http://localhost:4000`
 
-## 📡 API Endpoints
+##  API Endpoints
 
 ### Projects
 | Method | Endpoint | Auth | Description |
@@ -121,7 +121,7 @@ Server runs at `http://localhost:4000`
 |--------|----------|-------------|
 | GET | `/api/health` | API health check |
 
-## 🌍 Deployment (Render)
+##  Deployment (Render)
 
 | Setting | Value |
 |---------|-------|
